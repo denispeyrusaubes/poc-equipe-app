@@ -18,7 +18,3 @@ volumes:
 volumeMounts:
   - name: tmp
     mountPath: /tmp
-
-secretStore:
-  enabled: true
-  name: vault-equipe
