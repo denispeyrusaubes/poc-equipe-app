@@ -1,0 +1,35 @@
+replicaCount: 1
+fullnameOverride: ""
+
+image:
+  repository: ""
+  tag: ""
+  pullPolicy: IfNotPresent
+
+podLabels: {}
+extraEnv: {}
+resources: {}
+
+service:
+  port: 8080
+
+# Secrets existants transmis au conteneur sous forme de variables d'environnement.
+existingSecrets: []
+  # - name: secretName
+  #   keys:
+  #     secretKey: ENV_VAR_NAME
+
+volumes: []
+volumeMounts: []
+
+# SecretStore créé par le chart. À laisser éteint quand la plateforme en fournit un :
+# seul son nom (name) est alors référencé par les ExternalSecret.
+secretStore:
+  enabled: false
+  name: ""
+
+# ExternalSecret lus dans le SecretStore ci-dessus, un Secret Kubernetes par élément.
+externalSecrets:
+  enabled: false
+  refreshInterval: 1h
+  items: []

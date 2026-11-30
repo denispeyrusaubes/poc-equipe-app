@@ -1,7 +1,7 @@
 # poc-equipe-app
 
 Dépôt de l'équipe applicative dans un POC Argo CD à deux projets : uniquement des fichiers values du
-chart `webapp` (publié sur ghcr.io). Il ne contient aucun objet du socle (namespace, SecretStore,
+chart `helloworld` (dont les sources sont dans `chart/helloworld/`, publié sur ghcr.io). Il ne contient aucun objet du socle (namespace, SecretStore,
 ServiceAccount de lecture des secrets) : ils sont fournis par la plateforme (`poc-plateforme`).
 
 Un dossier par release dans `values/int/` : `helm-chart.yaml` (chart, registre, version), `values.yaml`
