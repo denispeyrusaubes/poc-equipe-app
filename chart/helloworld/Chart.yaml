@@ -2,4 +2,4 @@ apiVersion: v2
 name: helloworld
 description: "Chart minimal pour le POC (Deployment, Service, ExternalSecret, SecretStore optionnel)"
 type: application
-version: 0.1.0
+version: 0.2.0
