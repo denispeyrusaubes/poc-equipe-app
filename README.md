@@ -4,8 +4,9 @@ Dépôt de l'équipe applicative dans un POC Argo CD à deux projets : uniquemen
 chart `helloworld` (dont les sources sont dans `chart/helloworld/`, publié sur ghcr.io). Il ne contient aucun objet du socle (namespace, SecretStore,
 ServiceAccount de lecture des secrets) : ils sont fournis par la plateforme (`poc-plateforme`).
 
-Un dossier par release dans `values/int/` : `helm-chart.yaml` (chart, registre, version), `values.yaml`
-(configuration) et `values-image.yaml` (image).
+Un dossier par release dans `releases/` : `helm-chart.yaml` (chart, registre OCI et version, choisis par
+l'équipe), `values.yaml` (configuration) et `values-image.yaml` (image). Chaque dossier crée une Application,
+sans intervention de la plateforme ; un dépôt vide n'en crée aucune.
 
 | Release | Rôle |
 |---|---|
