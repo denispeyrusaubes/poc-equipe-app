@@ -1,0 +1,3 @@
+name: webapp
+repository: oci://ghcr.io/denispeyrusaubes/charts
+version: 1.3.1
